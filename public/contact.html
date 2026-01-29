@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neem contact op voor een gratis gesprek over maatwerk software. Binnen 2 werkdagen reactie.">
+  <title>Contact | I.T. - Software & Data Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+  <!-- Navigation -->
+  <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="/" class="flex items-center space-x-2">
+          <span class="text-2xl font-bold text-forest">{itSDD}</span>
+        </a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/diensten.html" class="nav-link">Diensten</a>
+          <a href="/portfolio.html" class="nav-link">Portfolio</a>
+          <a href="/over.html" class="nav-link">Over Ilse</a>
+          <a href="/contact.html" class="nav-link-active">Contact</a>
+        </div>
+        <button type="button" class="md:hidden p-2 rounded-lg hover:bg-gray-100" id="mobile-menu-btn">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+      <div class="md:hidden hidden pb-4" id="mobile-menu">
+        <div class="flex flex-col space-y-3">
+          <a href="/" class="nav-link py-2">Home</a>
+          <a href="/diensten.html" class="nav-link py-2">Diensten</a>
+          <a href="/portfolio.html" class="nav-link py-2">Portfolio</a>
+          <a href="/over.html" class="nav-link py-2">Over Ilse</a>
+          <a href="/contact.html" class="nav-link-active py-2">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-forest-50 to-white py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-charcoal mb-6">
+        Laten we kennismaken
+      </h1>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+        Plan een gratis gesprek van 30 minuten, of stuur een bericht. Geen verplichtingen, geen verkooppraatje—gewoon een eerlijk gesprek over jouw situatie.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Form -->
+        <div>
+          <h2 class="text-2xl font-bold text-charcoal mb-6">Stuur een bericht</h2>
+
+          <form id="contact-form" class="space-y-6">
+            <div>
+              <label for="naam" class="block text-sm font-medium text-charcoal mb-2">
+                Naam <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="naam"
+                name="naam"
+                required
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-forest focus:border-forest transition-colors"
+                placeholder="Je naam"
+              >
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-medium text-charcoal mb-2">
+                E-mailadres <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-forest focus:border-forest transition-colors"
+                placeholder="naam@bedrijf.be"
+              >
+            </div>
+
+            <div>
+              <label for="bericht" class="block text-sm font-medium text-charcoal mb-2">
+                Vertel over je project of vraag <span class="text-red-500">*</span>
+              </label>
+              <textarea
+                id="bericht"
+                name="bericht"
+                rows="5"
+                required
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-forest focus:border-forest transition-colors resize-none"
+                placeholder="Waar kan ik je mee helpen? Vertel gerust wat over je situatie..."
+              ></textarea>
+            </div>
+
+            <div>
+              <button
+                type="submit"
+                id="submit-btn"
+                class="btn-primary w-full md:w-auto"
+              >
+                <span id="btn-text">Verstuur bericht</span>
+                <svg id="btn-spinner" class="hidden w-5 h-5 ml-2 animate-spin" fill="none" viewBox="0 0 24 24">
+                  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                  <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Success Message -->
+            <div id="success-message" class="hidden bg-forest-50 border border-forest-200 rounded-lg p-4">
+              <div class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-forest flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-forest">Bedankt voor je bericht!</h3>
+                  <p class="text-forest-700 text-sm mt-1">Ik neem binnen 2 werkdagen contact met je op.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Error Message -->
+            <div id="error-message" class="hidden bg-red-50 border border-red-200 rounded-lg p-4">
+              <div class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-red-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/>
+                </svg>
+                <div>
+                  <h3 class="font-semibold text-red-700">Er ging iets mis</h3>
+                  <p id="error-text" class="text-red-600 text-sm mt-1">Probeer het later opnieuw.</p>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <p class="text-sm text-gray-500 mt-6">
+            Je gegevens worden alleen gebruikt om je bericht te beantwoorden. Geen nieuwsbrieven, geen reclame, geen gedoe.
+          </p>
+        </div>
+
+        <!-- Info -->
+        <div>
+          <h2 class="text-2xl font-bold text-charcoal mb-6">Wat kun je verwachten?</h2>
+
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 bg-forest-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-charcoal">Snelle reactie</h3>
+                <p class="text-gray-600 text-sm">Ik reageer binnen 2 werkdagen op je bericht.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 bg-gold-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-charcoal">Gratis gesprek</h3>
+                <p class="text-gray-600 text-sm">30 minuten om je situatie te bespreken. Vrijblijvend.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 bg-sage-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-sage-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-charcoal">Eerlijk advies</h3>
+                <p class="text-gray-600 text-sm">Als maatwerk niet de beste oplossing is voor jou, zeg ik dat ook.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Info Box -->
+          <div class="bg-forest-50 rounded-xl p-6 mt-8">
+            <h3 class="font-semibold text-charcoal mb-4">Bedrijfsgegevens</h3>
+            <ul class="space-y-2 text-gray-600 text-sm">
+              <li><span class="font-medium">Bedrijf:</span> I.T. - Software & Data Development</li>
+              <li><span class="font-medium">BTW:</span> BE1029.203.652</li>
+              <li><span class="font-medium">RPR:</span> Hoeilaart, België</li>
+              <li><span class="font-medium">Werkgebied:</span> België & Nederland (remote)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <span class="text-2xl font-bold text-white">{itSDD}</span>
+          <p class="text-gray-400 mt-4 max-w-md">Maatwerk software voor ondernemers in België en Nederland.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Pagina's</h4>
+          <ul class="space-y-2">
+            <li><a href="/" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="/diensten.html" class="text-gray-400 hover:text-white transition-colors">Diensten</a></li>
+            <li><a href="/portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+            <li><a href="/over.html" class="text-gray-400 hover:text-white transition-colors">Over Ilse</a></li>
+            <li><a href="/contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>België & Nederland</li>
+            <li>Remote samenwerking</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-400 text-sm">© 2026 I.T. - Software & Data Development | BTW: BE1029.203.652</p>
+        <a href="/privacy.html" class="text-gray-400 hover:text-white text-sm transition-colors mt-4 md:mt-0">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Contact form
+    const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const btnText = document.getElementById('btn-text');
+    const btnSpinner = document.getElementById('btn-spinner');
+    const successMessage = document.getElementById('success-message');
+    const errorMessage = document.getElementById('error-message');
+    const errorText = document.getElementById('error-text');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Reset messages
+      successMessage.classList.add('hidden');
+      errorMessage.classList.add('hidden');
+
+      // Show loading state
+      submitBtn.disabled = true;
+      btnText.textContent = 'Verzenden...';
+      btnSpinner.classList.remove('hidden');
+
+      const formData = {
+        naam: document.getElementById('naam').value,
+        email: document.getElementById('email').value,
+        bericht: document.getElementById('bericht').value,
+      };
+
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+          successMessage.classList.remove('hidden');
+          form.reset();
+        } else {
+          errorText.textContent = data.error || 'Er ging iets mis. Probeer het later opnieuw.';
+          errorMessage.classList.remove('hidden');
+        }
+      } catch (err) {
+        errorText.textContent = 'Kon geen verbinding maken. Controleer je internetverbinding.';
+        errorMessage.classList.remove('hidden');
+      } finally {
+        // Reset button state
+        submitBtn.disabled = false;
+        btnText.textContent = 'Verstuur bericht';
+        btnSpinner.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+</html>

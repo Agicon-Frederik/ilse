@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maatwerk software voor KMO's in België en Nederland. Ik bouw applicaties die groeien met jouw bedrijf. Transparante prijzen, persoonlijke aanpak.">
+  <meta name="keywords" content="software op maat, maatwerk applicaties, KMO software, web applicaties, freelance developer, België, Nederland">
+  <meta name="author" content="Ilse - I.T. Software & Data Development">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="I.T. - Software & Data Development | Maatwerk software voor KMO's">
+  <meta property="og:description" content="Software die groeit met jouw bedrijf. Transparante prijzen, persoonlijke aanpak.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://it-softwareanddata-development.be">
+
+  <title>I.T. - Software & Data Development | Maatwerk software voor KMO's</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+  <!-- Navigation -->
+  <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <a href="/" class="flex items-center space-x-2">
+          <span class="text-2xl font-bold text-forest">{itSDD}</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/" class="nav-link-active">Home</a>
+          <a href="/diensten.html" class="nav-link">Diensten</a>
+          <a href="/portfolio.html" class="nav-link">Portfolio</a>
+          <a href="/over.html" class="nav-link">Over Ilse</a>
+          <a href="/contact.html" class="btn-primary">Contact</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button type="button" class="md:hidden p-2 rounded-lg hover:bg-gray-100" id="mobile-menu-btn">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div class="md:hidden hidden pb-4" id="mobile-menu">
+        <div class="flex flex-col space-y-3">
+          <a href="/" class="nav-link-active py-2">Home</a>
+          <a href="/diensten.html" class="nav-link py-2">Diensten</a>
+          <a href="/portfolio.html" class="nav-link py-2">Portfolio</a>
+          <a href="/over.html" class="nav-link py-2">Over Ilse</a>
+          <a href="/contact.html" class="btn-primary text-center mt-2">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-forest-50 to-white py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-6">
+            Software die groeit met jouw bedrijf
+          </h1>
+          <p class="text-xl text-gray-600 mb-8">
+            Ik bouw applicaties voor ondernemers die klaar zijn om handmatig werk achter zich te laten. Geen gedoe, wel resultaat.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="/contact.html" class="btn-primary">
+              Plan een gratis gesprek
+              <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+            <a href="/portfolio.html" class="btn-secondary">
+              Bekijk projecten
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+            <div class="flex items-center space-x-4 mb-6">
+              <div class="w-16 h-16 bg-forest-100 rounded-full flex items-center justify-center">
+                <svg class="w-8 h-8 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-semibold text-charcoal">Veilig & betrouwbaar</p>
+                <p class="text-sm text-gray-500">Gebouwd met zorg voor jouw data</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700">Vaste prijzen, geen verrassingen</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700">Remote samenwerking in BE & NL</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700">Ondersteuning na oplevering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USP Section -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="section-title">Waarom ik?</h2>
+        <p class="section-subtitle mx-auto">
+          Een andere aanpak levert andere resultaten op.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- USP 1 -->
+        <div class="card text-center">
+          <div class="w-14 h-14 bg-forest-100 rounded-xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-7 h-7 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Analytisch tot in detail</h3>
+          <p class="text-gray-600">
+            Mijn neurodivergente brein ziet patronen die anderen missen. Dat betekent: betere analyse, minder bugs, doordachte oplossingen.
+          </p>
+        </div>
+
+        <!-- USP 2 -->
+        <div class="card text-center">
+          <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-7 h-7 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Eerlijk en transparant</h3>
+          <p class="text-gray-600">
+            Vaste prijzen, geen verrassingen. Je weet vooraf wat het kost en wat je krijgt. En als iets niet kan, zeg ik dat ook.
+          </p>
+        </div>
+
+        <!-- USP 3 -->
+        <div class="card text-center">
+          <div class="w-14 h-14 bg-sage-100 rounded-xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-7 h-7 text-sage-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Groeit mee</h3>
+          <p class="text-gray-600">
+            Je applicatie past zich aan als je bedrijf verandert. Geen complete herbouw nodig, maar uitbreiden wanneer jij er klaar voor bent.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recognition Section -->
+  <section class="py-16 md:py-24 bg-forest-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="section-title">Herken je dit?</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "Je Excel-bestand van 47 tabbladen dat niemand meer durft aan te raken"
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "De facturen die je handmatig overtypt van het ene systeem naar het andere"
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "Die 'tijdelijke' Access-database van 2015 waar je bedrijf nog steeds op draait"
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "Het zoeken naar die ene klantgegevens in drie verschillende systemen"
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "De voorraadlijst die nooit up-to-date is, hoe vaak je hem ook bijwerkt"
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gold">
+          <p class="text-gray-700 italic">
+            "Software die net niet doet wat jij nodig hebt—maar bijna"
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <p class="text-lg text-charcoal mb-6">Herkenbaar? Laten we praten over een oplossing.</p>
+        <a href="/contact.html" class="btn-primary">
+          Plan een gratis gesprek
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="section-title">Wat kost het?</h2>
+        <p class="section-subtitle mx-auto">
+          Duidelijke pakketten met vaste prijzen. Je weet vooraf waar je aan toe bent.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Starter -->
+        <div class="card relative">
+          <h3 class="text-xl font-bold text-forest mb-2">Starter</h3>
+          <p class="text-gray-600 text-sm mb-4">Eenvoudige tools</p>
+          <div class="mb-6">
+            <span class="text-3xl font-bold text-charcoal">€2.200</span>
+            <span class="text-gray-500 text-sm">excl. btw</span>
+          </div>
+          <ul class="space-y-3 mb-6">
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">Tot 4 database tabellen</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">3 extra opties inbegrepen</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">12 maanden onderhoud</span>
+            </li>
+          </ul>
+          <a href="/diensten.html" class="btn-secondary w-full">Meer info</a>
+        </div>
+
+        <!-- Basis -->
+        <div class="card relative border-2 border-forest">
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1 rounded-full">POPULAIR</span>
+          </div>
+          <h3 class="text-xl font-bold text-forest mb-2">Basis</h3>
+          <p class="text-gray-600 text-sm mb-4">Standaard applicaties</p>
+          <div class="mb-6">
+            <span class="text-3xl font-bold text-charcoal">€4.500</span>
+            <span class="text-gray-500 text-sm">excl. btw</span>
+          </div>
+          <ul class="space-y-3 mb-6">
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">Tot 6 database tabellen</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">1 extra optie inbegrepen</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">18 maanden onderhoud</span>
+            </li>
+          </ul>
+          <a href="/diensten.html" class="btn-primary w-full">Meer info</a>
+        </div>
+
+        <!-- Medium -->
+        <div class="card relative">
+          <h3 class="text-xl font-bold text-forest mb-2">Medium</h3>
+          <p class="text-gray-600 text-sm mb-4">Uitgebreide systemen</p>
+          <div class="mb-6">
+            <span class="text-3xl font-bold text-charcoal">€6.900</span>
+            <span class="text-gray-500 text-sm">excl. btw</span>
+          </div>
+          <ul class="space-y-3 mb-6">
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">Tot 8 database tabellen</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">Alle opties beschikbaar</span>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-5 h-5 text-forest flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">24 maanden onderhoud</span>
+            </li>
+          </ul>
+          <a href="/diensten.html" class="btn-secondary w-full">Meer info</a>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="/diensten.html" class="text-forest font-medium hover:text-forest-600 inline-flex items-center">
+          Bekijk alle pakketten en opties
+          <svg class="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16 md:py-24 bg-forest">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+        Klaar om jouw applicatie te laten bouwen?
+      </h2>
+      <p class="text-xl text-forest-100 mb-8 max-w-2xl mx-auto">
+        Of je nu een concreet idee hebt of nog niet precies weet wat je nodig hebt—ik denk graag met je mee. Tijdens een gratis gesprek bekijken we samen welk pakket het beste past.
+      </p>
+      <a href="/contact.html" class="btn-gold text-lg">
+        Plan een gratis gesprek
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <!-- Brand -->
+        <div class="md:col-span-2">
+          <span class="text-2xl font-bold text-white">{itSDD}</span>
+          <p class="text-gray-400 mt-4 max-w-md">
+            Maatwerk software voor ondernemers in België en Nederland. Software die groeit met jouw bedrijf.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="font-semibold text-white mb-4">Pagina's</h4>
+          <ul class="space-y-2">
+            <li><a href="/" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="/diensten.html" class="text-gray-400 hover:text-white transition-colors">Diensten</a></li>
+            <li><a href="/portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+            <li><a href="/over.html" class="text-gray-400 hover:text-white transition-colors">Over Ilse</a></li>
+            <li><a href="/contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>België & Nederland</li>
+            <li>Remote samenwerking</li>
+            <li class="pt-2">
+              <a href="/contact.html" class="text-gold hover:text-gold-300 transition-colors">
+                Neem contact op →
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-400 text-sm">
+          © 2026 I.T. - Software & Data Development | BTW: BE1029.203.652
+        </p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="/privacy.html" class="text-gray-400 hover:text-white text-sm transition-colors">
+            Privacy Policy
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

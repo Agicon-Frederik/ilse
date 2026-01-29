@@ -1,0 +1,23 @@
+{
+  "name": "ilse-website",
+  "version": "1.0.0",
+  "description": "I.T. - Software & Data Development website",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node src/server.js\" \"npx tailwindcss -i ./src/input.css -o ./public/css/style.css --watch\"",
+    "build": "npx tailwindcss -i ./src/input.css -o ./public/css/style.css --minify",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.8",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-charcoal antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-forest text-white font-medium rounded-lg
+           hover:bg-forest-600 focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2
+           transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-white text-forest font-medium rounded-lg
+           border-2 border-forest hover:bg-forest-50 focus:outline-none focus:ring-2 focus:ring-forest
+           focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-gold text-white font-medium rounded-lg
+           hover:bg-gold-500 focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2
+           transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow duration-200;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-forest mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-gray-600 max-w-2xl;
+  }
+
+  .nav-link {
+    @apply text-charcoal hover:text-forest font-medium transition-colors duration-200;
+  }
+
+  .nav-link-active {
+    @apply text-forest font-semibold;
+  }
+}
